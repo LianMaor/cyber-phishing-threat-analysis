@@ -1,4 +1,4 @@
-# 🛡️ Milestone M1 – Project Definition and Work Plan
+# Milestone M1 – Project Definition and Work Plan
 
 ## Project Topic
 AI-based phishing message detection with explainability (xAI) and mapping to MITRE ATT&CK.
