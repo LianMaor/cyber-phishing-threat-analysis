@@ -7,7 +7,7 @@ An integrative project for AI-based phishing detection, explainable AI (xAI), ev
 
 ## 1. Architecture Diagram
 
-![System Architecture Diagram](docs/architecture_diagram.jpeg)
+![System Architecture Diagram](architecture_diagram.jpeg)
 
 ### Pipeline Flow and Core Components
 1. **Message Ingestion:** Ingesting incoming emails and messages (benign vs. phishing), and extracting text (subject and body), URLs, sender attributes, and urgency/social engineering indicators.
