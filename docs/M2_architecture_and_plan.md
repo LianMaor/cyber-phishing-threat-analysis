@@ -1,4 +1,4 @@
-# 🚨 Milestone M2 – Architecture, Data Sources, Threat Model, and Evaluation Plan
+# 🛡️ Milestone M2 – Architecture, Data Sources, Threat Model, and Evaluation Plan
 
 ## Project Topic
 An integrative project for AI-based phishing detection, explainable AI (xAI), evidence-based MITRE ATT&CK mapping, and analyst support grounded in Meta-AI principles.
