@@ -1,4 +1,4 @@
-# M3 – Working Baseline Report
+# 🛡️M3 – Working Baseline Report
 
 ## Overview
 This document summarizes the **M3 (Working Baseline)** milestone for the AI-based phishing detection and threat analysis project. It records the end-to-end prototype pipeline, sample input/output artifacts, leakage-prevention split, and baseline evaluation setup.
