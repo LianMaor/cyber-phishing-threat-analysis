@@ -1,0 +1,14 @@
+[
+  {
+    "input_text": "Urgent account suspension Your account will be suspended in 24 hours. Verify now. http://verify-check.example/login",
+    "true_label": 1,
+    "predicted_label": 1,
+    "phishing_probability": 0.6124
+  },
+  {
+    "input_text": "Team lunch Are you joining lunch at 12:30 today?",
+    "true_label": 0,
+    "predicted_label": 0,
+    "phishing_probability": 0.3812
+  }
+]
