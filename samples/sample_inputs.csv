@@ -1,0 +1,7 @@
+id,subject,body,sender,url,label
+1,"Urgent account suspension","Your account will be suspended in 24 hours. Verify now.","security@verify-check.example","http://verify-check.example/login",1
+2,"Lab notes for tomorrow","Hi Lian and Noy, sharing the updated notes and meeting time.","teammate@hit.ac.il","",0
+3,"Unusual sign-in detected","Enter your password to confirm your identity.","alerts@auth-reset.example","http://auth-reset.example",1
+4,"Team lunch","Are you joining lunch at 12:30 today?","colleague@example.com","",0
+5,"Billing confirmation required","Update your payment details to avoid service interruption.","billing@pay-update.example","http://pay-update.example",1
+6,"Milestone review reminder","Our M3 check-in is scheduled for Monday morning.","advisor@hit.ac.il","",0
