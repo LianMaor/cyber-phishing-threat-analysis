@@ -42,7 +42,7 @@ def split_dataset(X: list[str], y: list[int], seed: int = 42):
         return X_train_val, X_test, X_test, y_train_val, y_test, y_test
 
     val_counts = pd.Series(y_train_val).value_counts()
-    stratify_val = y_train_val if int(val_counts.min()) >= 2 else None
+    stratify_val = None
     X_train, X_val, y_train, y_val = train_test_split(
         X_train_val, y_train_val, test_size=val_size, random_state=seed, stratify=stratify_val
     )
