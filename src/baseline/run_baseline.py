@@ -33,7 +33,7 @@ def split_dataset(X: list[str], y: list[int], seed: int = 42):
     if test_size == 0:
         return X, X, X, y, y, y
 
-    stratify_arg = y if min_class_count >= 2 and (len(X) - test_size) >= len(class_counts) else None
+    stratify_arg = y if min_class_count >= 2 and test_size >= len(class_counts) and (len(X) - test_size) >= len(class_counts) else None
     X_train_val, X_test, y_train_val, y_test = train_test_split(
         X, y, test_size=test_size, random_state=seed, stratify=stratify_arg
     )
