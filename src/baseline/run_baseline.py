@@ -1,10 +1,52 @@
 import json
 from pathlib import Path
+
 import pandas as pd
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import classification_report, f1_score
 from sklearn.model_selection import train_test_split
+
+
+def split_dataset(X: list[str], y: list[int], seed: int = 42):
+    """Split into Train/Validation/Test when large enough; safely fall back for tiny samples."""
+    n_samples = len(X)
+    class_counts = pd.Series(y).value_counts()
+    min_class_count = int(class_counts.min()) if len(class_counts) > 0 else 0
+
+    if n_samples >= 12 and len(class_counts) >= 2 and min_class_count >= 3:
+        X_train_val, X_test, y_train_val, y_test = train_test_split(
+            X, y, test_size=0.2, random_state=seed, stratify=y
+        )
+        val_counts = pd.Series(y_train_val).value_counts()
+        stratify_val = y_train_val if int(val_counts.min()) >= 2 else None
+        X_train, X_val, y_train, y_val = train_test_split(
+            X_train_val, y_train_val, test_size=0.25, random_state=seed, stratify=stratify_val
+        )
+        return X_train, X_val, X_test, y_train, y_val, y_test
+
+    print(
+        f"[WARN] Sample set too small for stratified 3-way split "
+        f"(n={n_samples}, min_class={min_class_count}). Using non-stratified fallback."
+    )
+    test_size = max(1, min(len(X) - 1, int(round(len(X) * 0.2)))) if len(X) >= 2 else 0
+    if test_size == 0:
+        return X, X, X, y, y, y
+
+    stratify_arg = y if min_class_count >= 2 and (len(X) - test_size) >= len(class_counts) else None
+    X_train_val, X_test, y_train_val, y_test = train_test_split(
+        X, y, test_size=test_size, random_state=seed, stratify=stratify_arg
+    )
+    val_size = 1 if len(X_train_val) >= 2 else 0
+    if val_size == 0:
+        return X_train_val, X_test, X_test, y_train_val, y_test, y_test
+
+    val_counts = pd.Series(y_train_val).value_counts()
+    stratify_val = y_train_val if int(val_counts.min()) >= 2 else None
+    X_train, X_val, y_train, y_val = train_test_split(
+        X_train_val, y_train_val, test_size=val_size, random_state=seed, stratify=stratify_val
+    )
+    return X_train, X_val, X_test, y_train, y_val, y_test
 
 
 def main() -> None:
@@ -14,23 +56,13 @@ def main() -> None:
 
     df = pd.read_csv(data_path).drop_duplicates(subset=["subject", "body", "url"]).copy()
     df["text"] = (
-        df["subject"].fillna("")
-        + " "
-        + df["body"].fillna("")
-        + " "
-        + df["url"].fillna("")
+        df["subject"].fillna("") + " " + df["body"].fillna("") + " " + df["url"].fillna("")
     ).str.strip()
 
     X = df["text"].tolist()
     y = df["label"].astype(int).tolist()
 
-    # Split into Train / Validation / Test upfront to prevent data leakage
-    X_train_val, X_test, y_train_val, y_test = train_test_split(
-        X, y, test_size=0.2, random_state=42, stratify=y
-    )
-    X_train, X_val, y_train, y_val = train_test_split(
-        X_train_val, y_train_val, test_size=0.25, random_state=42, stratify=y_train_val
-    )
+    X_train, X_val, X_test, y_train, y_val, y_test = split_dataset(X, y, seed=42)
 
     vectorizer = TfidfVectorizer(lowercase=True, ngram_range=(1, 2))
     X_train_vec = vectorizer.fit_transform(X_train)
