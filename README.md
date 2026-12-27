@@ -4,15 +4,6 @@ AI-driven phishing detection, explainability (xAI), and MITRE ATT&CK threat anal
 
 **Team:** Lian Maor and Noy Mlynek
 
-## Milestones
-
-| Milestone | Status | Document |
-| :--- | :--- | :--- |
-| M1 – Project definition | Done | [M1_project_proposal.md](docs/M1_project_proposal.md) |
-| M2 – Architecture and plan | Done | [M2_architecture_and_plan.md](docs/M2_architecture_and_plan.md) |
-| M3 – Working baseline | Done | [M3_working_baseline.md](docs/M3_working_baseline.md) |
-| M4 – AI integration | Ready for review | [M4_ai_integration.md](docs/M4_ai_integration.md) |
-
 ## M4 – AI Integration
 
 M4 integrates a LightGBM detector with the M3 baseline on 25,922 documented messages. It adds calibrated probabilities, SHAP explanations, evidence-based MITRE ATT&CK hypotheses and routing of uncertain messages to an analyst.
