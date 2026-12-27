@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# M4: downloaded corpora and trained models are reproducible, not versioned
+data/raw/
+models/
