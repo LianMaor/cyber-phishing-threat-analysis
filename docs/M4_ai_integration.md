@@ -1,8 +1,5 @@
 # 🛡️ M4 – AI Integration Report
 
-**Team:** Lian Maor and Noy Mlynek  
-**Milestone:** M4 | AI integration (due 03 Jan 2027)
-
 ## Summary
 
 M4 adds a LightGBM phishing detector next to the M3 baseline, on a documented dataset of 25,922 messages. On a held-out Test set of 5,184 messages, the detector reaches **F1 0.984 against 0.953** for the baseline. **That result does not carry over to unseen sources:** trained on one pair of sources and tested on another, its F1 falls to 0.297 and 0.674. The prototype is suitable for analyst support, not for automatic blocking.
