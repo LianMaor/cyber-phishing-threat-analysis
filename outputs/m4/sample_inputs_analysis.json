@@ -1,0 +1,432 @@
+[
+  {
+    "message_id": "1",
+    "subject": "Urgent account suspension",
+    "true_label": 1,
+    "baseline": {
+      "calibrated_probability": 0.9954,
+      "label": 1
+    },
+    "ai_detector": {
+      "calibrated_probability": 0.9997,
+      "label": 1
+    },
+    "triage": "likely_phishing",
+    "shap_log_odds": {
+      "base_value": -7.0697,
+      "top_features": [
+        {
+          "feature": "word:your",
+          "value": 0.183,
+          "shap": 2.6478
+        },
+        {
+          "feature": "word:account",
+          "value": 0.504,
+          "shap": 2.2585
+        },
+        {
+          "feature": "evidence:urgency",
+          "value": 2.0,
+          "shap": 1.5472
+        },
+        {
+          "feature": "word:wrote",
+          "value": 0.0,
+          "shap": 0.9068
+        },
+        {
+          "feature": "word:verify",
+          "value": 0.4951,
+          "shap": 0.8543
+        },
+        {
+          "feature": "word:will",
+          "value": 0.1895,
+          "shap": 0.8364
+        }
+      ]
+    },
+    "attack_mapping": {
+      "attack_version": "20.2",
+      "status": "hypotheses_for_analyst_validation",
+      "techniques": [
+        {
+          "technique": "T1566.002",
+          "name": "Phishing: Spearphishing Link",
+          "confidence": "medium",
+          "evidence": [
+            "suspicious_url: hxxp://verify-check[.]example/login (credential/security wording in host name)"
+          ],
+          "uncertainty": "The URL was not visited. If the page only harvests credentials, T1598.003 fits better than T1566.002."
+        }
+      ]
+    },
+    "analyst_decision": {
+      "decision": null,
+      "rationale": null,
+      "allowed": [
+        "accept",
+        "challenge",
+        "reject"
+      ]
+    }
+  },
+  {
+    "message_id": "2",
+    "subject": "Lab notes for tomorrow",
+    "true_label": 0,
+    "baseline": {
+      "calibrated_probability": 0.0073,
+      "label": 0
+    },
+    "ai_detector": {
+      "calibrated_probability": 0.0024,
+      "label": 0
+    },
+    "triage": "likely_legitimate",
+    "shap_log_odds": {
+      "base_value": -7.0697,
+      "top_features": [
+        {
+          "feature": "word:your",
+          "value": 0.0,
+          "shap": -0.8835
+        },
+        {
+          "feature": "word:wrote",
+          "value": 0.0,
+          "shap": 0.6202
+        },
+        {
+          "feature": "word:re",
+          "value": 0.0,
+          "shap": 0.4159
+        },
+        {
+          "feature": "word:list",
+          "value": 0.0,
+          "shap": 0.3802
+        },
+        {
+          "feature": "word:account",
+          "value": 0.0,
+          "shap": -0.3682
+        },
+        {
+          "feature": "word:it",
+          "value": 0.0,
+          "shap": 0.3371
+        }
+      ]
+    },
+    "attack_mapping": {
+      "attack_version": "20.2",
+      "status": "no_mapping_no_explicit_evidence",
+      "techniques": []
+    },
+    "analyst_decision": {
+      "decision": null,
+      "rationale": null,
+      "allowed": [
+        "accept",
+        "challenge",
+        "reject"
+      ]
+    }
+  },
+  {
+    "message_id": "3",
+    "subject": "Unusual sign-in detected",
+    "true_label": 1,
+    "baseline": {
+      "calibrated_probability": 0.9729,
+      "label": 1
+    },
+    "ai_detector": {
+      "calibrated_probability": 0.9809,
+      "label": 1
+    },
+    "triage": "likely_phishing",
+    "shap_log_odds": {
+      "base_value": -7.0697,
+      "top_features": [
+        {
+          "feature": "word:your",
+          "value": 0.2177,
+          "shap": 2.7685
+        },
+        {
+          "feature": "word:wrote",
+          "value": 0.0,
+          "shap": 0.8653
+        },
+        {
+          "feature": "word:confirm",
+          "value": 0.3287,
+          "shap": 0.7917
+        },
+        {
+          "feature": "evidence:credential_request",
+          "value": 1.0,
+          "shap": 0.7206
+        },
+        {
+          "feature": "word:password",
+          "value": 0.3442,
+          "shap": 0.6999
+        },
+        {
+          "feature": "word:the",
+          "value": 0.0,
+          "shap": 0.6012
+        }
+      ]
+    },
+    "attack_mapping": {
+      "attack_version": "20.2",
+      "status": "hypotheses_for_analyst_validation",
+      "techniques": [
+        {
+          "technique": "T1566.002",
+          "name": "Phishing: Spearphishing Link",
+          "confidence": "high",
+          "evidence": [
+            "suspicious_url: hxxp://auth-reset[.]example (credential/security wording in host name)",
+            "credential_request: Enter your password to confirm your identity"
+          ],
+          "uncertainty": "The URL was not visited. If the page only harvests credentials, T1598.003 fits better than T1566.002."
+        },
+        {
+          "technique": "T1598.003",
+          "name": "Phishing for Information: Spearphishing Link",
+          "confidence": "high",
+          "evidence": [
+            "credential_request: Enter your password to confirm your identity",
+            "suspicious_url: hxxp://auth-reset[.]example (credential/security wording in host name)"
+          ],
+          "uncertainty": "Competes with T1566.002: message text cannot show whether the goal is information or system access."
+        }
+      ]
+    },
+    "analyst_decision": {
+      "decision": null,
+      "rationale": null,
+      "allowed": [
+        "accept",
+        "challenge",
+        "reject"
+      ]
+    }
+  },
+  {
+    "message_id": "4",
+    "subject": "Team lunch",
+    "true_label": 0,
+    "baseline": {
+      "calibrated_probability": 0.0176,
+      "label": 0
+    },
+    "ai_detector": {
+      "calibrated_probability": 0.0178,
+      "label": 0
+    },
+    "triage": "likely_legitimate",
+    "shap_log_odds": {
+      "base_value": -7.0697,
+      "top_features": [
+        {
+          "feature": "word:team",
+          "value": 0.6914,
+          "shap": 1.1048
+        },
+        {
+          "feature": "word:the",
+          "value": 0.0,
+          "shap": 0.8017
+        },
+        {
+          "feature": "word:your",
+          "value": 0.0,
+          "shap": -0.7536
+        },
+        {
+          "feature": "word:are",
+          "value": 0.2715,
+          "shap": -0.7187
+        },
+        {
+          "feature": "word:at",
+          "value": 0.2687,
+          "shap": -0.658
+        },
+        {
+          "feature": "word:wrote",
+          "value": 0.0,
+          "shap": 0.618
+        }
+      ]
+    },
+    "attack_mapping": {
+      "attack_version": "20.2",
+      "status": "no_mapping_no_explicit_evidence",
+      "techniques": []
+    },
+    "analyst_decision": {
+      "decision": null,
+      "rationale": null,
+      "allowed": [
+        "accept",
+        "challenge",
+        "reject"
+      ]
+    }
+  },
+  {
+    "message_id": "5",
+    "subject": "Billing confirmation required",
+    "true_label": 1,
+    "baseline": {
+      "calibrated_probability": 0.8761,
+      "label": 1
+    },
+    "ai_detector": {
+      "calibrated_probability": 0.9962,
+      "label": 1
+    },
+    "triage": "likely_phishing",
+    "shap_log_odds": {
+      "base_value": -7.0697,
+      "top_features": [
+        {
+          "feature": "word:your",
+          "value": 0.1653,
+          "shap": 2.4377
+        },
+        {
+          "feature": "word:payment",
+          "value": 0.416,
+          "shap": 1.7791
+        },
+        {
+          "feature": "word:wrote",
+          "value": 0.0,
+          "shap": 0.9006
+        },
+        {
+          "feature": "word:required",
+          "value": 0.3305,
+          "shap": 0.684
+        },
+        {
+          "feature": "evidence:credential_request",
+          "value": 1.0,
+          "shap": 0.6653
+        },
+        {
+          "feature": "word:service",
+          "value": 0.314,
+          "shap": 0.5759
+        }
+      ]
+    },
+    "attack_mapping": {
+      "attack_version": "20.2",
+      "status": "hypotheses_for_analyst_validation",
+      "techniques": [
+        {
+          "technique": "T1566.002",
+          "name": "Phishing: Spearphishing Link",
+          "confidence": "high",
+          "evidence": [
+            "suspicious_url: hxxp://pay-update[.]example (credential/security wording in host name)",
+            "credential_request: Update your payment details"
+          ],
+          "uncertainty": "The URL was not visited. If the page only harvests credentials, T1598.003 fits better than T1566.002."
+        },
+        {
+          "technique": "T1598.003",
+          "name": "Phishing for Information: Spearphishing Link",
+          "confidence": "high",
+          "evidence": [
+            "credential_request: Update your payment details",
+            "suspicious_url: hxxp://pay-update[.]example (credential/security wording in host name)"
+          ],
+          "uncertainty": "Competes with T1566.002: message text cannot show whether the goal is information or system access."
+        }
+      ]
+    },
+    "analyst_decision": {
+      "decision": null,
+      "rationale": null,
+      "allowed": [
+        "accept",
+        "challenge",
+        "reject"
+      ]
+    }
+  },
+  {
+    "message_id": "6",
+    "subject": "Milestone review reminder",
+    "true_label": 0,
+    "baseline": {
+      "calibrated_probability": 0.0221,
+      "label": 0
+    },
+    "ai_detector": {
+      "calibrated_probability": 0.0599,
+      "label": 0
+    },
+    "triage": "likely_legitimate",
+    "shap_log_odds": {
+      "base_value": -7.0697,
+      "top_features": [
+        {
+          "feature": "word:the",
+          "value": 0.0,
+          "shap": 0.8652
+        },
+        {
+          "feature": "word:your",
+          "value": 0.0,
+          "shap": -0.758
+        },
+        {
+          "feature": "word:wrote",
+          "value": 0.0,
+          "shap": 0.6975
+        },
+        {
+          "feature": "word:re",
+          "value": 0.0,
+          "shap": 0.4887
+        },
+        {
+          "feature": "word:list",
+          "value": 0.0,
+          "shap": 0.4806
+        },
+        {
+          "feature": "word:it",
+          "value": 0.0,
+          "shap": 0.386
+        }
+      ]
+    },
+    "attack_mapping": {
+      "attack_version": "20.2",
+      "status": "no_mapping_no_explicit_evidence",
+      "techniques": []
+    },
+    "analyst_decision": {
+      "decision": null,
+      "rationale": null,
+      "allowed": [
+        "accept",
+        "challenge",
+        "reject"
+      ]
+    }
+  }
+]

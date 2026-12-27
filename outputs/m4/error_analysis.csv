@@ -1,0 +1,32 @@
+id,source,error,p_ai,p_baseline,triage,words,subject,top_shap
+6375c8b77ccfcdf5,nigerian_fraud,FN,0.0001,0.0046,likely_legitimate,24,Re: VdIAGRA,word:your=-0.78; word:the=-0.53; word:wrote=+0.49; word:are=-0.46; word:re=-0.43
+27c7064c4e9e490c,nigerian_fraud,FN,0.0002,0.0043,likely_legitimate,114,Re: Monkey costumes,word:your=-0.76; word:we=+0.73; word:wrote=+0.56; word:they=-0.50; word:account=-0.38
+ed0af87b35b9b164,nigerian_fraud,FN,0.0089,0.0838,likely_legitimate,43,"HELLO,",word:we=+0.73; word:your=-0.71; word:wrote=+0.70; word:the=+0.59; word:it=-0.52
+7c12a8e965063113,nazario,FN,0.0106,0.0443,likely_legitimate,237,Phishing Email Corpus,word:your=+2.14; word:wrote=+0.64; word:account=-0.45; word:at=-0.44; word:re=+0.40
+8d8abc6bb92c8c8f,nazario,FN,0.0242,0.1219,likely_legitimate,75,"Shipment Confirmation - Thank You So Much, Member!",word:below=+0.97; word:list=-0.80; word:your=-0.70; word:confirm=+0.69; word:wrote=+0.64
+db81d93774ad7867,nazario,FN,0.0255,0.387,analyst_review,643,Order Shipping Confirmation #[number],word:unsubscribe=-1.21; word:payment=+1.02; word:your=+1.00; word:wrote=+0.60; word:see=-0.48
+cfd1e3522d523e92,nazario,FN,0.1162,0.0989,analyst_review,107,Fw: Mould Purchase Order - order#84014,word:wrote=+0.78; word:your=-0.75; word:view=+0.55; word:re=+0.53; word:but=-0.49
+f660deb5b8bebde6,nazario,FN,0.1368,0.0612,analyst_review,55,DON'T DELETE THIS MESSAGE -- FOLDER INTERNAL DATA,word:your=+1.85; word:will=+1.13; word:important=+0.83; word:wrote=+0.77; word:re=-0.64
+e0559b3bc3ad8fcb,nazario,FN,0.1546,0.0577,analyst_review,9,PLS READ THE NEW USAA NEW YEAR UPDATE NOW,style:caps_ratio=+2.06; word:the=-0.84; word:your=-0.71; word:wrote=+0.65; word:re=+0.53
+e4d0e871b639a7d2,nazario,FN,0.1875,0.4454,analyst_review,300,Your Tax Refund Review,word:unsubscribe=-1.02; word:your=+0.98; word:security=+0.92; word:wrote=+0.72; word:click=+0.61
+ac7fafae16c66cf5,nigerian_fraud,FN,0.2297,0.1583,analyst_review,43,Mead post from [email] requires approval,word:your=+2.31; word:administrator=+1.21; word:requested=+0.98; word:wrote=+0.63; word:the=-0.52
+1635ebd850d86679,nazario,FN,0.3847,0.1153,analyst_review,33,Paid Invoice & Credit Card Receipt,word:your=+1.75; word:click=+1.64; word:save=-0.71; word:wrote=+0.69; word:list=+0.43
+88721ad93437aeb8,nazario,FN,0.3858,0.3544,analyst_review,97,Review 11 Quarrantine Incoming Mails to [email],word:incoming=+1.64; word:dear=+1.49; word:your=+1.31; word:pm=-0.94; style:caps_ratio=+0.87
+66934782fb209975,nigerian_fraud,FN,0.4126,0.0979,analyst_review,45,Researchers post from [email] requires approval,word:your=+2.62; word:administrator=+1.27; word:requested=+0.99; word:wrote=+0.66; word:re=-0.50
+9fe832217dc57325,nazario,FN,0.4489,0.0324,analyst_review,7,Important Notification,word:notification=+1.81; word:your=-0.79; word:wrote=+0.74; word:important=+0.70; word:the=+0.69
+774e3d5b6e8e3699,nigerian_fraud,FN,0.4523,0.9173,analyst_review,426,A VOTRE ATTENTION,word:que=+1.33; word:de=+1.06; word:wrote=+0.69; word:pour=+0.67; word:your=-0.55
+bbcd0f9f4edde14d,nazario,FN,0.4554,0.5606,analyst_review,18,Email Quota,word:click=+2.24; word:the=+0.77; word:wrote=+0.73; word:your=-0.71; word:mail=+0.64
+ac1aa0533f162961,nazario,FN,0.4663,0.7123,analyst_review,125,Spam Quarantine Notification,word:your=+2.08; word:notification=+1.52; word:url=-1.13; word:below=+0.87; word:wrote=+0.74
+1c374a3f4e9f6125,nigerian_fraud,FN,0.5008,0.9764,analyst_review,142,Investment Partnership....,word:tony=-2.41; word:your=+2.11; word:investment=+1.24; word:will=+0.81; word:wrote=+0.78
+0033f051ed708c5d,nigerian_fraud,FN,0.5149,0.9966,analyst_review,890,From:Mike Rossman,word:transaction=+2.11; word:kindly=+0.93; word:assist=+0.70; word:wrote=+0.69; word:university=-0.66
+d821a6d57d6ec10f,nazario,FN,0.5351,0.6169,analyst_review,172,Email Activition [email],word:contact=+0.87; word:reply=+0.79; word:your=-0.78; word:wrote=+0.78; word:please=+0.70
+8d25ecab3f8f4c7d,nazario,FN,0.5564,0.1465,analyst_review,61,New Recording [13913670],word:your=+2.52; word:wrote=+0.73; word:the=+0.63; word:message=+0.56; word:date=-0.50
+1a91b99ba1e3332c,nazario,FN,0.5566,0.1535,analyst_review,10,We're having some trouble with your current billing information #_[number],word:your=+2.57; word:pm=-1.12; word:wrote=+0.76; word:the=+0.69; word:information=+0.64
+fd52c7dea47435ff,ceas08,FP,0.5679,0.0989,analyst_review,46,Direct message from SpamExperts via web,word:your=+2.39; word:delivery=+1.17; word:wrote=+0.75; word:off=-0.71; word:at=-0.60
+2998cd827a81d259,ceas08,FP,0.5927,0.0698,analyst_review,91,Pbl.spamhaus.org down?,word:org=+2.07; word:security=+0.82; word:wrote=+0.76; word:the=+0.65; word:list=+0.52
+3fdd7b211efd24f4,ceas08,FP,0.6651,0.5441,likely_phishing,91,"Memo, Best Birthday Wishes to You!!!",word:your=+2.21; word:dear=+1.37; word:click=+1.11; word:wrote=+0.73; word:inbox=+0.57
+07916b4b77f0a33f,ceas08,FP,0.7722,0.0844,analyst_review,57,"[FoRK] One Laptop Per Child, Give One Get One",word:payment=+2.14; word:your=+1.45; word:will=+1.11; word:wrote=+0.77; word:list=+0.53
+06092ed2d646e5e5,ceas08,FP,0.8044,0.7487,likely_phishing,71,Bugzilla: confirm account creation,word:account=+3.28; word:your=+1.56; evidence:credential_request=+1.10; word:confirm=+0.81; word:wrote=+0.75
+1a8badc3d0f1a568,ceas08,FP,0.8581,0.5397,likely_phishing,43,Confirm reset of password for Tracker,word:your=+1.72; word:below=+1.23; evidence:credential_request=+0.81; word:wrote=+0.80; word:confirm=+0.76
+12b2a2d14512863e,ceas08,FP,0.8907,0.9839,likely_phishing,229,Important Information Regarding Your Verizon Wireless Account.,word:account=+3.11; word:your=+2.13; word:payment=+1.20; word:wrote=+0.74; word:click=+0.67
+5ffc967eb6caeea8,ceas08,FP,0.9136,0.8681,likely_phishing,64,SPSS.com Verification,word:account=+3.07; word:your=+2.34; word:verify=+0.89; word:below=+0.84; word:wrote=+0.80
